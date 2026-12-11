@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CryptoTrackAppIlya</string>
+    <string name="api_key">5208bf63c63ba915540200e8d9b5a2610a28bbd07f07cd2940878a4e7c8a25a7</string>
+
+    <string name="title_crypto_tracker">Курс криптовалюты</string>
+    <string name="price_placeholder">Выберите пару и нажмите «Обновить»</string>
+    <string name="refresh">Обновить</string>
+    <string name="auto_refresh">Автообновление</string>
+    <string name="interval_hint">30</string>
+    <string name="default_interval">30</string>
+    <string name="seconds_short">сек.</string>
+    <string name="history">История котировок</string>
+    <string name="price_format">%1$s / %2$s: %3$s</string>
+    <string name="error_prefix">Ошибка: %1$s</string>
+</resources>
